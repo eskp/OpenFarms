@@ -20,9 +20,7 @@ confidence: medium
 uncertainty: >-
   Sowing and planting months, spacing and time to flowering follow Gardenate's calendar for French marigold in its Australia temperate zone, which covers Melbourne. Flowering months are estimated from the sowing months and time to flowering.
 sources:
-  - title: "Growing Marigold, French in Australia - temperate climate"
-    publisher: Gardenate
-    url: https://gardenate.com/plant/Marigold%2C%2BFrench?zone=2
+  - gardenate-french-marigold-au-temperate
 license: CC-BY-SA-4.0
 authors: [OpenFarms contributors]
 last_reviewed: '2026-12-09'

@@ -20,9 +20,7 @@ confidence: medium
 uncertainty: >-
   Sowing and planting months, spacing and time to harvest follow Gardenate's calendar for its Australia temperate zone, which covers Melbourne. Harvest months are estimated from the sowing months and time to harvest. Plants often grow larger than the listed spacing allows.
 sources:
-  - title: "Growing Borage (Burrage, Bugloss) in Australia - temperate climate"
-    publisher: Gardenate
-    url: https://gardenate.com/plant/Borage?zone=2
+  - gardenate-borage-au-temperate
 license: CC-BY-SA-4.0
 authors: [OpenFarms contributors]
 last_reviewed: '2026-12-09'

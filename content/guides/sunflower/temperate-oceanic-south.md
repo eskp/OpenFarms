@@ -20,9 +20,7 @@ confidence: medium
 uncertainty: >-
   Sowing and planting months, spacing and time to maturity follow Gardenate's calendar for its Australia temperate zone, which covers Melbourne. Harvest months are estimated from the sowing months and time to maturity.
 sources:
-  - title: "Growing Sunflower (Helianthus) in Australia - temperate climate"
-    publisher: Gardenate
-    url: https://gardenate.com/plant/Sunflower?zone=2
+  - gardenate-sunflower-au-temperate
 license: CC-BY-SA-4.0
 authors: [OpenFarms contributors]
 last_reviewed: '2026-12-09'

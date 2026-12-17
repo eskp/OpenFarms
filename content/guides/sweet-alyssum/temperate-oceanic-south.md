@@ -20,9 +20,7 @@ confidence: medium
 uncertainty: >-
   Gardenate's calendar for its Australia temperate zone, which covers Melbourne, marks every month for sowing and planting. In practice growth is slow in the coldest weeks. Flowering months are estimated from time to flowering.
 sources:
-  - title: "Growing Alyssum (Sweet Alice) in Australia - temperate climate"
-    publisher: Gardenate
-    url: https://gardenate.com/plant/Alyssum?zone=2
+  - gardenate-alyssum-au-temperate
 license: CC-BY-SA-4.0
 authors: [OpenFarms contributors]
 last_reviewed: '2026-12-09'

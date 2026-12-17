@@ -20,9 +20,7 @@ confidence: medium
 uncertainty: >-
   Sowing and planting months, spacing and time to flowering follow Gardenate's calendar for its Australia temperate zone, which covers Melbourne. Harvest months are estimated from the sowing months and time to flowering. Frost cuts plants back in colder inland sites.
 sources:
-  - title: "Growing Nasturtium (Indian cress) in Australia - temperate climate"
-    publisher: Gardenate
-    url: https://gardenate.com/plant/Nasturtium?zone=2
+  - gardenate-nasturtium-au-temperate
 license: CC-BY-SA-4.0
 authors: [OpenFarms contributors]
 last_reviewed: '2026-12-09'

@@ -8,9 +8,7 @@ lifecycle: annual
 origin: curated
 sun: full
 sources:
-  - title: "Growing Calendula (Garden marigold) in Australia - temperate climate"
-    publisher: Gardenate
-    url: https://gardenate.com/plant/Calendula?zone=2
+  - gardenate-calendula-au-temperate
 license: CC-BY-SA-4.0
 authors: [OpenFarms contributors]
 last_reviewed: '2026-12-09'

@@ -17,9 +17,7 @@ confidence: low
 uncertainty: >-
   Yates gives only broad timing: grow through the growing season, harvest from spring to autumn, propagate from spring cuttings, and plants reach about 1 m across, which is used here as the spacing. Planting in spring is the usual practice for a frost-tender perennial in Melbourne but is not a sourced month list. Plants may drop their leaves in a cold winter.
 sources:
-  - title: "How to Grow Lemon Verbena"
-    publisher: Yates Australia
-    url: https://www.yates.com.au/how-to-grow/lemon-verbena/
+  - yates-lemon-verbena
 license: CC-BY-SA-4.0
 authors: [OpenFarms contributors]
 last_reviewed: '2026-12-09'
