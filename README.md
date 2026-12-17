@@ -5,6 +5,7 @@
 **Free and open growing guides, matched to your climate.**
 
 👉 Live demo: **https://karimogit.github.io/OpenFarms/**
+
 📦 Offline Kiwix ZIM: **https://browse.community.library.kiwix.org/#lang=&q=openfarms**
 
 Pick a place on the map (or search 34,000+ offline cities, or type lat/lon) → OpenFarms looks up its
