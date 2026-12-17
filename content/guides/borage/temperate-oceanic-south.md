@@ -8,7 +8,7 @@ reference_location: 'Melbourne, Victoria, Australia'
 calendar:
   sow_indoors: [9, 10, 11, 12]
   sow_direct: [10, 11, 12]
-  plant: [1, 10, 11, 12]
+  plant: [1, 9, 10, 11, 12]
   harvest: [1, 2, 3, 4, 12]
 days_to_maturity: [55, 65]
 spacing:
